@@ -1,6 +1,6 @@
 Hi, my name is Ricardo 👋
 
-After several years as a policy advisor and Mendix low-code developer at the municipality of Rotterdam, curiosity brought me to the 42 school. Where I'm working on completing the core curriculum, here I learned to write C, C++ and Python. I like building tools that solve real-world problems.
+After several years as aMendix low-code developer, curiosity brought me to the 42 school. Here I learned to write C, C++ and Python. I like building tools that solve real-world problems.
 
 Highlights
 🐚 Minishell: a Bash-like shell in C with pipes, redirections, heredocs, signals and built-ins (team of two)
